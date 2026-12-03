@@ -20,7 +20,7 @@ The vNAAATS plugin adds a row of tools to the top of the EuroScope radar screen.
 
 Left-click the button to turn it on or off. **Right-click** it to step through the sizes.
 
-- **Halo:** 5, 10, 15, 20, 25, 30, 60, 100 NM. Orange means you are tracking the aircraft, blue means someone else is.
+- **Halo:** 5, 10, 15, 20, 25, 30, 60, 100 NM (100 needs plugin 2.9.8 or newer). Orange means you are tracking the aircraft, blue means someone else is.
 - **PTL:** 5, 10, 15, 20, 25, 30, 60 minutes.
 
 A halo is a quick visual check, for example a 15 NM halo for ADS-B pairs that need 15 NM longitudinal. It is not a separation standard in itself. For aircraft that are not ADS-B equipped the minima are in minutes (see [Chapter 2](../../sops/general/chap2.md)), so use PTL or Sep instead.
