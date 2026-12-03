@@ -47,6 +47,7 @@ Access is a personal key plus a live VATSIM connection. There is no password to 
 - [Using the Flight Data Display](fdd.md): strips, the aircraft menu and a typical shift.
 - [natTrak and RCL reminders](nattrak.md): pending and cleared requests, and the automatic reminder.
 - [CPDLC in vNAAATS](cpdlc.md): signing in with your Hoppie code and working with pilots.
+- [Radar and separation tools](radar-tools.md): Halo, PTL, Sep, RBL, PIV and QDM on the EuroScope screen.
 - [Problems and questions](troubleshooting.md).
 
 The full user manual, with videos, is at [vnaaats.com/manual](https://vnaaats.com/manual).
